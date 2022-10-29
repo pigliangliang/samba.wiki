@@ -1,5 +1,5 @@
-Welcome to the samba wiki!
-​Samba安装方式：YUM安装
+
+#​Samba安装方式：YUM安装
 一、实验环境：
 客户端：Windows  访问samba服务器
 
